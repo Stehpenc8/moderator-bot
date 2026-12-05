@@ -1,0 +1,16 @@
+# Пример автозапуска на Linux-сервере (не проверялось в рамках проекта).
+# Положите проект в /opt/moderator_bot, создайте там .env, затем:
+#   sudo cp deploy/moderator-bot.service /etc/systemd/system/
+#   sudo systemctl enable --now moderator-bot
+[Unit]
+Description=Telegram moderator bot
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/moderator_bot
+ExecStart=/usr/bin/python3 bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

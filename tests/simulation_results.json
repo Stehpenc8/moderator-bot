@@ -1,0 +1,87 @@
+{
+ "accuracy": {
+  "tp": 270,
+  "fp": 0,
+  "fn": 0,
+  "tn": 730,
+  "kind_ok": 270,
+  "total": 1000,
+  "precision": 1.0,
+  "recall": 1.0,
+  "fp_rate": 0.0,
+  "per_kind": {
+   "banned_word": {
+    "detected": 90,
+    "total": 90
+   },
+   "link": {
+    "detected": 90,
+    "total": 90
+   },
+   "spam": {
+    "detected": 60,
+    "total": 60
+   },
+   "banned_char": {
+    "detected": 30,
+    "total": 30
+   }
+  }
+ },
+ "hard_cases": [
+  [
+   "ты mudak",
+   null
+  ],
+  [
+   "ты huy",
+   null
+  ],
+  [
+   "п!издец",
+   null
+  ],
+  [
+   "ты му-дак-то какой",
+   null
+  ],
+  [
+   "go to my channel in bio",
+   null
+  ],
+  [
+   "сайт: spam dot com",
+   null
+  ],
+  [
+   "ты муд@к",
+   null
+  ],
+  [
+   "ссылка в профиле",
+   null
+  ]
+ ],
+ "stream": {
+  "messages": 1000,
+  "seconds": 2.44,
+  "msgs_per_sec": 410,
+  "deleted": 270,
+  "violations_logged": 270,
+  "by_kind": {
+   "link": 90,
+   "banned_word": 90,
+   "spam": 60,
+   "banned_char": 30
+  },
+  "reminders_sent": 10,
+  "reminders_expected": 10,
+  "counter_after": 0
+ },
+ "flood": {
+  "sent": 20,
+  "window_s": 10,
+  "flagged": 15,
+  "expected": 15
+ }
+}
